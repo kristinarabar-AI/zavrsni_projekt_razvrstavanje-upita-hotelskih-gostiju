@@ -1,0 +1,2 @@
+Model,Accuracy,Precision (macro),Recall (macro),F1 (macro)
+"Logistička regresija (BoW (1,2))",0.9938666666666667,0.9975513048717186,0.9913541666666666,0.9944068572900299

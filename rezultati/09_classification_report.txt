@@ -1,0 +1,22 @@
+                   precision    recall  f1-score   support
+
+          BILLING      0.993     0.953     0.973       150
+CANCELLATION_FEES      1.000     0.993     0.997       150
+         CHECK_IN      1.000     0.987     0.993       150
+        CHECK_OUT      0.993     1.000     0.997       150
+          CONTACT      1.000     1.000     1.000       300
+            EVENT      0.993     0.993     0.993       150
+         FEEDBACK      0.997     0.997     0.997       300
+            HOTEL      0.984     0.998     0.991      1200
+          LUGGAGE      1.000     0.987     0.993       150
+             MENU      1.000     0.980     0.990       150
+            NIGHT      1.000     0.993     0.997       150
+    PARKING_SPACE      1.000     1.000     1.000       150
+             PETS      1.000     0.987     0.993       150
+           POINTS      1.000     1.000     1.000       150
+           REFUND      1.000     1.000     1.000       150
+  SHUTTLE_SERVICE      1.000     0.993     0.997       150
+
+         accuracy                          0.994      3750
+        macro avg      0.998     0.991     0.994      3750
+     weighted avg      0.994     0.994     0.994      3750

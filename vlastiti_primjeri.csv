@@ -1,0 +1,23 @@
+poruka,ocekivana_kategorija,druga_moguca_kategorija,vrsta_testa
+"Hi, what time can we check in on Saturday? We arrive around 11 am.",CHECK_IN,,standardna
+"Do you have a vegan option on the restaurant menu tonight?",MENU,,standardna
+"We are organising a small wedding reception for 60 people, do you have a hall?",EVENT,,standardna
+"Where can I download the invoice for my company?",BILLING,,standardna
+"I would like to stay one more night, is the room still free?",NIGHT,,standardna
+"hi can i bring my dog, he is smal and very quite",PETS,,pravopisne pogreške / sleng
+"is there parkng at the hotel or do i need to find public garage??",PARKING_SPACE,,pravopisne pogreške / sleng
+"u didnt return my deposit yet!!! 3 weeks waiting",REFUND,,pravopisne pogreške / sleng
+"can i talk to a real person pls, the bot is useless",CONTACT,,pravopisne pogreške / sleng
+"We need to cancel our booking for next week, is there any cancellation fee?",CANCELLATION_FEES,HOTEL,dvije teme
+"Can we check out at 2 pm instead of 11? Also can you keep our luggage until the evening?",CHECK_OUT,LUGGAGE,dvije teme
+"The room was dirty and nobody answered at the reception. I want my money back.",REFUND,FEEDBACK,dvije teme
+"How do I use my loyalty points to get a free night?",POINTS,NIGHT,dvije teme
+"Pozdrav, možemo li doći s psom? Mali je, oko 5 kg.",PETS,,hrvatski / njemački
+"Imate li parking za auto ispred hotela?",PARKING_SPACE,,hrvatski / njemački
+"Kada je najranija prijava u sobu?",CHECK_IN,,hrvatski / njemački
+"Hallo, dürfen wir unseren Hund mitbringen?",PETS,,hrvatski / njemački
+"airport transfer pls",SHUTTLE_SERVICE,,vrlo kratka
+"invoice?",BILLING,,vrlo kratka
+"Thank you for the wonderful stay, the staff was amazing!",FEEDBACK,,standardna
+"Hi, we booked through Booking.com, can we change the dates from 12 to 14 July?",HOTEL,,standardna
+"What will the weather be like in Pula tomorrow?",IZVAN_OPSEGA,,izvan opsega

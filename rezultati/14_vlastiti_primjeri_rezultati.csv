@@ -1,0 +1,23 @@
+poruka,ocekivana_kategorija,druga_moguca_kategorija,vrsta_testa,klasicni,klasicni_sigurnost,klasicni_2.,tekst_nakon_predobrade,klasicni_tocno,zero_shot,zero_shot_sigurnost,zero_shot_tocno
+"Hi, what time can we check in on Saturday? We arrive around 11 am.",CHECK_IN,,standardna,CHECK_IN,0.95,LUGGAGE,hi time check in saturday arrive around 11,da,CHECK_IN,0.27,da
+Do you have a vegan option on the restaurant menu tonight?,MENU,,standardna,MENU,1.0,CONTACT,vegan option restaurant menu tonight,da,MENU,0.36,da
+"We are organising a small wedding reception for 60 people, do you have a hall?",EVENT,,standardna,HOTEL,0.24,CONTACT,organise small wed reception 60 people hall,ne,EVENT,0.55,da
+Where can I download the invoice for my company?,BILLING,,standardna,BILLING,0.99,CONTACT,download invoice company,da,BILLING,0.54,da
+"I would like to stay one more night, is the room still free?",NIGHT,,standardna,HOTEL,0.45,NIGHT,would like stay one night room still free,ne,NIGHT,0.71,da
+"hi can i bring my dog, he is smal and very quite",PETS,,pravopisne pogreške / sleng,PETS,0.99,CONTACT,hi bring dog smal quite,da,PETS,0.63,da
+is there parkng at the hotel or do i need to find public garage??,PARKING_SPACE,,pravopisne pogreške / sleng,HOTEL,0.92,EVENT,parkng hotel need find public garage,ne,PARKING_SPACE,0.29,da
+u didnt return my deposit yet!!! 3 weeks waiting,REFUND,,pravopisne pogreške / sleng,HOTEL,0.24,CONTACT,u didnt return deposit yet 3 week wait,ne,REFUND,0.23,da
+"can i talk to a real person pls, the bot is useless",CONTACT,,pravopisne pogreške / sleng,CONTACT,0.96,NIGHT,talk real person pls bot useless,da,FEEDBACK,0.19,ne
+"We need to cancel our booking for next week, is there any cancellation fee?",CANCELLATION_FEES,HOTEL,dvije teme,CANCELLATION_FEES,0.87,HOTEL,need cancel book next week cancellation fee,da,CANCELLATION_FEES,0.33,da
+Can we check out at 2 pm instead of 11? Also can you keep our luggage until the evening?,CHECK_OUT,LUGGAGE,dvije teme,LUGGAGE,0.56,CHECK_OUT,check out 2 pm instead 11 also keep luggage even,da,LUGGAGE,0.38,da
+The room was dirty and nobody answered at the reception. I want my money back.,REFUND,FEEDBACK,dvije teme,HOTEL,0.81,FEEDBACK,room dirty nobody answer reception want money back,ne,REFUND,0.8,da
+How do I use my loyalty points to get a free night?,POINTS,NIGHT,dvije teme,POINTS,1.0,NIGHT,use loyalty point get free night,da,POINTS,0.62,da
+"Pozdrav, možemo li doći s psom? Mali je, oko 5 kg.",PETS,,hrvatski / njemački,HOTEL,0.24,CONTACT,pozdrav možemo li doći psom mali je oko 5 kg,ne,PETS,0.68,da
+Imate li parking za auto ispred hotela?,PARKING_SPACE,,hrvatski / njemački,PARKING_SPACE,0.6,CONTACT,imate li park za auto ispred hotela,da,PARKING_SPACE,0.55,da
+Kada je najranija prijava u sobu?,CHECK_IN,,hrvatski / njemački,HOTEL,0.24,CONTACT,kada je najranija prijava u sobu,ne,CHECK_IN,0.24,da
+"Hallo, dürfen wir unseren Hund mitbringen?",PETS,,hrvatski / njemački,HOTEL,0.24,CONTACT,hallo dürfen wir unseren hund mitbringen,ne,PETS,0.62,da
+airport transfer pls,SHUTTLE_SERVICE,,vrlo kratka,SHUTTLE_SERVICE,0.93,CONTACT,airport transfer pls,da,BILLING,0.21,ne
+invoice?,BILLING,,vrlo kratka,BILLING,0.92,CONTACT,invoice,da,BILLING,0.38,da
+"Thank you for the wonderful stay, the staff was amazing!",FEEDBACK,,standardna,HOTEL,0.21,FEEDBACK,thank wonderful stay staff amaze,ne,CHECK_IN,0.2,ne
+"Hi, we booked through Booking.com, can we change the dates from 12 to 14 July?",HOTEL,,standardna,HOTEL,0.97,PARKING_SPACE,hi book change date 12 14 july,da,HOTEL,0.17,da
+What will the weather be like in Pula tomorrow?,IZVAN_OPSEGA,,izvan opsega,CHECK_IN,0.52,PETS,weather like in pula tomorrow,-,BILLING,0.23,-
