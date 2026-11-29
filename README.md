@@ -96,6 +96,8 @@ Grafovi i tablice nalaze se u mapi `rezultati/` (raspodjela kategorija, usporedb
 ├── zavrsni_projekt_razvrstavanje_upitafinalno.ipynb   # cijeli postupak s rezultatima (Google Colab)
 ├── demo_razvrstavanje_upita.ipynb                     # demonstracija: učitava model i razvrstava poruke
 ├── vlastiti_primjeri.csv                              # 22 vlastite testne poruke
+├── Zavrsni_projekt_prezentacija.pptx                  # prezentacija (PowerPoint)
+├── Zavrsni_projekt_prezentacija.pdf                   # prezentacija (PDF)
 ├── requirements.txt
 ├── README.md
 └── rezultati/                                         # grafovi, tablice i spremljeni model (0,6 MB)
